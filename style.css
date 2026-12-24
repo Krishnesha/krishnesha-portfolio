@@ -642,3 +642,92 @@ footer {
         height: 190px;
     }
 }
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+.about-text p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.about-details {
+    display: grid;
+    gap: 18px;
+}
+
+.about-detail-card {
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.025);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.about-detail-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.about-detail-card h4 {
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+.about-detail-card h3 {
+    margin-bottom: 8px;
+}
+
+.about-detail-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-text h3 {
+        font-size: 22px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
