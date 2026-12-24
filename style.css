@@ -731,3 +731,59 @@ footer {
     }
 
 }
+
+/* =====================================
+   RESUME DOWNLOAD BUTTON
+===================================== */
+
+.resume-button-container {
+    margin-top: 30px;
+}
+
+.resume-button-container .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.resume-button-container .button:hover {
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   RESUME VIEWER
+===================================== */
+
+.resume-description {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin: 15px 0 25px;
+}
+
+.resume-viewer {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: white;
+}
+
+.resume-viewer iframe {
+    display: block;
+    width: 100%;
+    height: 700px;
+    border: none;
+}
+
+.resume-download {
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .resume-viewer iframe {
+        height: 500px;
+    }
+}
